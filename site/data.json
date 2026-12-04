@@ -2,7 +2,7 @@
   "meta": {
     "version": 1,
     "updated_at": "2026-11-30",
-    "generated_at": "2026-12-03T06:56:18.607Z",
+    "generated_at": "2026-12-04T07:44:06.651Z",
     "source_repo": "laoma2053/awesome-zhuiju-free",
     "source_branch": "main"
   },
@@ -55,8 +55,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://dduotv01.top/",
-        "response_ms": 300,
-        "checked_at": "2026-12-03T01:26:30.031Z",
+        "response_ms": 490,
+        "checked_at": "2026-12-04T01:32:38.719Z",
         "attempts": 1,
         "error": null
       }
@@ -109,8 +109,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://haopianwang.com/",
-        "response_ms": 1139,
-        "checked_at": "2026-12-03T01:26:30.082Z",
+        "response_ms": 865,
+        "checked_at": "2026-12-04T01:32:38.880Z",
         "attempts": 1,
         "error": null
       }
@@ -163,8 +163,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.kankanya.me/",
-        "response_ms": 703,
-        "checked_at": "2026-12-03T01:26:30.083Z",
+        "response_ms": 722,
+        "checked_at": "2026-12-04T01:32:38.881Z",
         "attempts": 1,
         "error": null
       }
@@ -218,8 +218,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.novipnoad.uk/",
-        "response_ms": 1281,
-        "checked_at": "2026-12-03T01:26:30.084Z",
+        "response_ms": 1618,
+        "checked_at": "2026-12-04T01:32:38.883Z",
         "attempts": 1,
         "error": null
       }
@@ -274,8 +274,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://gaze.red/",
-        "response_ms": 386,
-        "checked_at": "2026-12-03T01:26:30.331Z",
+        "response_ms": 235,
+        "checked_at": "2026-12-04T01:32:39.209Z",
         "attempts": 1,
         "error": null
       }
@@ -330,8 +330,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.sotvla.cc/",
-        "response_ms": 277,
-        "checked_at": "2026-12-03T01:26:30.717Z",
+        "response_ms": 262,
+        "checked_at": "2026-12-04T01:32:39.444Z",
         "attempts": 1,
         "error": null
       }
@@ -480,8 +480,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.tdgo.shop/",
-        "response_ms": 431,
-        "checked_at": "2026-12-03T01:26:30.786Z",
+        "response_ms": 74,
+        "checked_at": "2026-12-04T01:32:39.603Z",
         "attempts": 1,
         "error": null
       }
@@ -535,8 +535,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://ddmf.net/",
-        "response_ms": 242,
-        "checked_at": "2026-12-03T01:26:30.994Z",
+        "response_ms": 271,
+        "checked_at": "2026-12-04T01:32:39.677Z",
         "attempts": 1,
         "error": null
       }
@@ -587,11 +587,11 @@
       "availability": {
         "resource_id": "appmovie",
         "url": "https://www.appmovie.art",
-        "status": "reachable",
-        "http_status": 200,
+        "status": "restricted",
+        "http_status": 403,
         "final_url": "https://www.appmovie.art/",
-        "response_ms": 701,
-        "checked_at": "2026-12-03T01:26:31.217Z",
+        "response_ms": 594,
+        "checked_at": "2026-12-04T01:32:39.706Z",
         "attempts": 1,
         "error": null
       }
@@ -645,8 +645,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://kuhh4jo.com/",
-        "response_ms": 1412,
-        "checked_at": "2026-12-03T01:26:31.221Z",
+        "response_ms": 2066,
+        "checked_at": "2026-12-04T01:32:39.745Z",
         "attempts": 1,
         "error": null
       }
@@ -747,8 +747,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.iyf.tv/",
-        "response_ms": 653,
-        "checked_at": "2026-12-03T01:26:31.236Z",
+        "response_ms": 350,
+        "checked_at": "2026-12-04T01:32:39.948Z",
         "attempts": 1,
         "error": null
       }
@@ -802,8 +802,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.czzymovie.com/",
-        "response_ms": 510,
-        "checked_at": "2026-12-03T01:26:31.365Z",
+        "response_ms": 779,
+        "checked_at": "2026-12-04T01:32:40.298Z",
         "attempts": 1,
         "error": null
       }
@@ -857,8 +857,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://libviobd.com/",
-        "response_ms": 714,
-        "checked_at": "2026-12-03T01:26:31.875Z",
+        "response_ms": 1254,
+        "checked_at": "2026-12-04T01:32:40.300Z",
         "attempts": 1,
         "error": null
       }
@@ -912,8 +912,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://www.aeete.com/",
-        "response_ms": 358,
-        "checked_at": "2026-12-03T01:26:31.889Z",
+        "response_ms": 670,
+        "checked_at": "2026-12-04T01:32:40.501Z",
         "attempts": 1,
         "error": null
       }
@@ -967,8 +967,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://dyrshd.net/",
-        "response_ms": 478,
-        "checked_at": "2026-12-03T01:26:31.918Z",
+        "response_ms": 4234,
+        "checked_at": "2026-12-04T01:32:41.077Z",
         "attempts": 1,
         "error": null
       }
@@ -1022,8 +1022,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.netflixgc.com/",
-        "response_ms": 190,
-        "checked_at": "2026-12-03T01:26:32.247Z",
+        "response_ms": 164,
+        "checked_at": "2026-12-04T01:32:41.171Z",
         "attempts": 1,
         "error": null
       }
@@ -1077,8 +1077,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.nfyingshi.com/",
-        "response_ms": 554,
-        "checked_at": "2026-12-03T01:26:32.396Z",
+        "response_ms": 565,
+        "checked_at": "2026-12-04T01:32:41.335Z",
         "attempts": 1,
         "error": null
       }
@@ -1179,8 +1179,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.ppnix.com/cn/",
-        "response_ms": 313,
-        "checked_at": "2026-12-03T01:26:32.437Z",
+        "response_ms": 338,
+        "checked_at": "2026-12-04T01:32:41.554Z",
         "attempts": 1,
         "error": null
       }
@@ -1234,8 +1234,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.dbku.tv/",
-        "response_ms": 181,
-        "checked_at": "2026-12-03T01:26:32.589Z",
+        "response_ms": 275,
+        "checked_at": "2026-12-04T01:32:41.811Z",
         "attempts": 1,
         "error": null
       }
@@ -1289,8 +1289,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.ymck.pro/",
-        "response_ms": 516,
-        "checked_at": "2026-12-03T01:26:32.633Z",
+        "response_ms": 266,
+        "checked_at": "2026-12-04T01:32:41.892Z",
         "attempts": 1,
         "error": null
       }
@@ -1346,8 +1346,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www1.aikanbot.com/",
-        "response_ms": 147,
-        "checked_at": "2026-12-03T01:26:32.750Z",
+        "response_ms": 561,
+        "checked_at": "2026-12-04T01:32:41.900Z",
         "attempts": 1,
         "error": null
       }
@@ -1449,8 +1449,8 @@
         "status": "unreachable",
         "http_status": 850,
         "final_url": "https://www.hhkan2.com/",
-        "response_ms": 2148,
-        "checked_at": "2026-12-03T01:26:32.770Z",
+        "response_ms": 2136,
+        "checked_at": "2026-12-04T01:32:42.086Z",
         "attempts": 2,
         "error": null
       }
@@ -1564,8 +1564,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://animeko.org/downloads/",
-        "response_ms": 343,
-        "checked_at": "2026-12-03T01:26:32.897Z",
+        "response_ms": 261,
+        "checked_at": "2026-12-04T01:32:42.158Z",
         "attempts": 1,
         "error": null
       }
@@ -1632,8 +1632,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://kazumi.app/download/",
-        "response_ms": 569,
-        "checked_at": "2026-12-03T01:26:32.950Z",
+        "response_ms": 256,
+        "checked_at": "2026-12-04T01:32:42.419Z",
         "attempts": 1,
         "error": null
       }
@@ -1698,8 +1698,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/4",
-        "response_ms": 728,
-        "checked_at": "2026-12-03T01:26:33.149Z",
+        "response_ms": 888,
+        "checked_at": "2026-12-04T01:32:42.461Z",
         "attempts": 1,
         "error": null
       }
@@ -1757,8 +1757,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/23",
-        "response_ms": 797,
-        "checked_at": "2026-12-03T01:26:33.240Z",
+        "response_ms": 667,
+        "checked_at": "2026-12-04T01:32:42.675Z",
         "attempts": 1,
         "error": null
       }
@@ -1817,8 +1817,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/27",
-        "response_ms": 529,
-        "checked_at": "2026-12-03T01:26:33.519Z",
+        "response_ms": 628,
+        "checked_at": "2026-12-04T01:32:43.342Z",
         "attempts": 1,
         "error": null
       }
@@ -1872,8 +1872,8 @@
         "status": "unreachable",
         "http_status": 404,
         "final_url": "https://zimuku.org/",
-        "response_ms": 297,
-        "checked_at": "2026-12-03T01:26:33.877Z",
+        "response_ms": 415,
+        "checked_at": "2026-12-04T01:32:43.349Z",
         "attempts": 1,
         "error": null
       }
@@ -1927,8 +1927,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://assrt.net/",
-        "response_ms": 1245,
-        "checked_at": "2026-12-03T01:26:34.037Z",
+        "response_ms": 1019,
+        "checked_at": "2026-12-04T01:32:43.764Z",
         "attempts": 1,
         "error": null
       }
@@ -1982,8 +1982,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://subhd.tv/",
-        "response_ms": 795,
-        "checked_at": "2026-12-03T01:26:34.048Z",
+        "response_ms": 601,
+        "checked_at": "2026-12-04T01:32:43.970Z",
         "attempts": 1,
         "error": null
       }
@@ -2037,8 +2037,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://kodi.tv/",
-        "response_ms": 211,
-        "checked_at": "2026-12-03T01:26:34.174Z",
+        "response_ms": 45,
+        "checked_at": "2026-12-04T01:32:44.222Z",
         "attempts": 1,
         "error": null
       }
@@ -2139,8 +2139,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://pan.ezv.cc/down.php/f83b92a24d61858666f13c5db938a292.txt",
-        "response_ms": 1724,
-        "checked_at": "2026-12-03T01:26:34.385Z",
+        "response_ms": 1751,
+        "checked_at": "2026-12-04T01:32:44.267Z",
         "attempts": 1,
         "error": null
       }
@@ -2194,8 +2194,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://www.xn--sss604efuw.cc/tv",
-        "response_ms": 458,
-        "checked_at": "2026-12-03T01:26:34.843Z",
+        "response_ms": 725,
+        "checked_at": "2026-12-04T01:32:44.571Z",
         "attempts": 1,
         "error": null
       }
@@ -2249,8 +2249,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://xn--z7x900a.net/tv",
-        "response_ms": 1261,
-        "checked_at": "2026-12-03T01:26:34.918Z",
+        "response_ms": 1196,
+        "checked_at": "2026-12-04T01:32:44.783Z",
         "attempts": 1,
         "error": null
       }
@@ -2306,8 +2306,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://www.xn--sss604efuw.net/tv",
-        "response_ms": 689,
-        "checked_at": "2026-12-03T01:26:35.282Z",
+        "response_ms": 929,
+        "checked_at": "2026-12-04T01:32:45.296Z",
         "attempts": 1,
         "error": null
       }
@@ -2362,8 +2362,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://xn--z7x900a.net/",
-        "response_ms": 3070,
-        "checked_at": "2026-12-03T01:26:35.301Z",
+        "response_ms": 4080,
+        "checked_at": "2026-12-04T01:32:45.311Z",
         "attempts": 1,
         "error": null
       }
@@ -2418,8 +2418,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://raw.liucn.cc/box/m.json",
-        "response_ms": 398,
-        "checked_at": "2026-12-03T01:26:35.971Z",
+        "response_ms": 437,
+        "checked_at": "2026-12-04T01:32:45.979Z",
         "attempts": 1,
         "error": null
       }
@@ -2471,13 +2471,13 @@
       "availability": {
         "resource_id": "xiao-ma",
         "url": "https://szyyds.cn/tv/x.json",
-        "status": "reachable",
-        "http_status": 206,
-        "final_url": "https://szyyds.cn/tv/x.json",
-        "response_ms": 1386,
-        "checked_at": "2026-12-03T01:26:36.109Z",
-        "attempts": 1,
-        "error": null
+        "status": "unreachable",
+        "http_status": null,
+        "final_url": null,
+        "response_ms": 948,
+        "checked_at": "2026-12-04T01:32:46.018Z",
+        "attempts": 2,
+        "error": "fetch failed"
       }
     },
     {
@@ -2531,8 +2531,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "http://www.y456y.com/",
-        "response_ms": 712,
-        "checked_at": "2026-12-03T01:26:36.179Z",
+        "response_ms": 977,
+        "checked_at": "2026-12-04T01:32:46.225Z",
         "attempts": 1,
         "error": null
       }
@@ -2588,8 +2588,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
-        "response_ms": 600,
-        "checked_at": "2026-12-03T01:26:36.369Z",
+        "response_ms": 546,
+        "checked_at": "2026-12-04T01:32:46.416Z",
         "attempts": 1,
         "error": null
       }
@@ -2644,8 +2644,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://xhztv.top/4k.json",
-        "response_ms": 181,
-        "checked_at": "2026-12-03T01:26:36.891Z",
+        "response_ms": 145,
+        "checked_at": "2026-12-04T01:32:46.962Z",
         "attempts": 1,
         "error": null
       }
@@ -2700,8 +2700,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://ys.cxkjg.cn/api/provide/tvbox",
-        "response_ms": 1467,
-        "checked_at": "2026-12-03T01:26:36.969Z",
+        "response_ms": 1037,
+        "checked_at": "2026-12-04T01:32:46.966Z",
         "attempts": 1,
         "error": null
       }
@@ -2757,8 +2757,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "http://124.71.19.220/",
-        "response_ms": 836,
-        "checked_at": "2026-12-03T01:26:37.072Z",
+        "response_ms": 991,
+        "checked_at": "2026-12-04T01:32:47.107Z",
         "attempts": 1,
         "error": null
       }
@@ -2813,8 +2813,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://47.96.82.41:5188/rose/18/xgg.json",
-        "response_ms": 422,
-        "checked_at": "2026-12-03T01:26:37.495Z",
+        "response_ms": 477,
+        "checked_at": "2026-12-04T01:32:47.202Z",
         "attempts": 1,
         "error": null
       }
@@ -2869,8 +2869,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://xhztv.top/xhz/",
-        "response_ms": 380,
-        "checked_at": "2026-12-03T01:26:37.908Z",
+        "response_ms": 279,
+        "checked_at": "2026-12-04T01:32:47.679Z",
         "attempts": 1,
         "error": null
       }
@@ -2925,8 +2925,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://www.xn--nsr30b.cc/",
-        "response_ms": 3319,
-        "checked_at": "2026-12-03T01:26:37.917Z",
+        "response_ms": 2574,
+        "checked_at": "2026-12-04T01:32:47.958Z",
         "attempts": 1,
         "error": null
       }
@@ -2981,8 +2981,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://6800.kstore.vip/fish.json",
-        "response_ms": 414,
-        "checked_at": "2026-12-03T01:26:38.288Z",
+        "response_ms": 805,
+        "checked_at": "2026-12-04T01:32:48.003Z",
         "attempts": 1,
         "error": null
       }
@@ -3037,8 +3037,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "http://xhztv.top/dc/",
-        "response_ms": 510,
-        "checked_at": "2026-12-03T01:26:38.371Z",
+        "response_ms": 702,
+        "checked_at": "2026-12-04T01:32:48.098Z",
         "attempts": 1,
         "error": null
       }
@@ -3093,8 +3093,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "http://xmbjm.fh4u.org/dc.txt",
-        "response_ms": 519,
-        "checked_at": "2026-12-03T01:26:38.436Z",
+        "response_ms": 283,
+        "checked_at": "2026-12-04T01:32:48.800Z",
         "attempts": 1,
         "error": null
       }
@@ -3149,8 +3149,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://ztha.top/TVBox/GYCK.json",
-        "response_ms": 1650,
-        "checked_at": "2026-12-03T01:26:38.702Z",
+        "response_ms": 2126,
+        "checked_at": "2026-12-04T01:32:48.808Z",
         "attempts": 1,
         "error": null
       }
@@ -3206,8 +3206,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.xhztv.pro/",
-        "response_ms": 507,
-        "checked_at": "2026-12-03T01:26:38.881Z",
+        "response_ms": 161,
+        "checked_at": "2026-12-04T01:32:49.083Z",
         "attempts": 1,
         "error": null
       }
@@ -3263,8 +3263,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.juhebd.com/",
-        "response_ms": 157,
-        "checked_at": "2026-12-03T01:26:38.955Z",
+        "response_ms": 74,
+        "checked_at": "2026-12-04T01:32:49.244Z",
         "attempts": 1,
         "error": null
       }
@@ -3318,8 +3318,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://video.ainunu.com/",
-        "response_ms": 614,
-        "checked_at": "2026-12-03T01:26:39.112Z",
+        "response_ms": 619,
+        "checked_at": "2026-12-04T01:32:49.318Z",
         "attempts": 1,
         "error": null
       }
@@ -3373,10 +3373,10 @@
         "resource_id": "bdflixs",
         "url": "https://www.bdflixs.com/",
         "status": "reachable",
-        "http_status": 206,
+        "http_status": 200,
         "final_url": "https://www.bdflixs.com/",
-        "response_ms": 1290,
-        "checked_at": "2026-12-03T01:26:39.388Z",
+        "response_ms": 777,
+        "checked_at": "2026-12-04T01:32:49.391Z",
         "attempts": 1,
         "error": null
       }
@@ -3432,8 +3432,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://www.ldysg.win/",
-        "response_ms": 1049,
-        "checked_at": "2026-12-03T01:26:39.726Z",
+        "response_ms": 759,
+        "checked_at": "2026-12-04T01:32:49.937Z",
         "attempts": 1,
         "error": null
       }
@@ -3488,8 +3488,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.mjf2020.com/",
-        "response_ms": 862,
-        "checked_at": "2026-12-03T01:26:40.352Z",
+        "response_ms": 955,
+        "checked_at": "2026-12-04T01:32:50.168Z",
         "attempts": 1,
         "error": null
       }
@@ -3543,8 +3543,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://www.cilixiong.org/",
-        "response_ms": 367,
-        "checked_at": "2026-12-03T01:26:40.678Z",
+        "response_ms": 467,
+        "checked_at": "2026-12-04T01:32:50.532Z",
         "attempts": 1,
         "error": null
       }
@@ -3598,8 +3598,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://ciligou.net/",
-        "response_ms": 259,
-        "checked_at": "2026-12-03T01:26:40.775Z",
+        "response_ms": 227,
+        "checked_at": "2026-12-04T01:32:50.696Z",
         "attempts": 1,
         "error": null
       }
@@ -3653,8 +3653,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.cld123.com/",
-        "response_ms": 131,
-        "checked_at": "2026-12-03T01:26:41.034Z",
+        "response_ms": 108,
+        "checked_at": "2026-12-04T01:32:50.923Z",
         "attempts": 1,
         "error": null
       }
@@ -3709,8 +3709,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.btbtla.com/",
-        "response_ms": 654,
-        "checked_at": "2026-12-03T01:26:41.045Z",
+        "response_ms": 772,
+        "checked_at": "2026-12-04T01:32:50.934Z",
         "attempts": 1,
         "error": null
       }
@@ -3765,8 +3765,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://pomo.mom/",
-        "response_ms": 1025,
-        "checked_at": "2026-12-03T01:26:41.165Z",
+        "response_ms": 999,
+        "checked_at": "2026-12-04T01:32:50.999Z",
         "attempts": 1,
         "error": null
       }
@@ -3821,8 +3821,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.dyg22.com/",
-        "response_ms": 1441,
-        "checked_at": "2026-12-03T01:26:41.214Z",
+        "response_ms": 1551,
+        "checked_at": "2026-12-04T01:32:51.031Z",
         "attempts": 1,
         "error": null
       }
@@ -3877,8 +3877,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.btsj6.com/",
-        "response_ms": 1550,
-        "checked_at": "2026-12-03T01:26:41.236Z",
+        "response_ms": 1547,
+        "checked_at": "2026-12-04T01:32:51.123Z",
         "attempts": 1,
         "error": null
       }
@@ -3933,8 +3933,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.mp4ba.vip/",
-        "response_ms": 1029,
-        "checked_at": "2026-12-03T01:26:41.699Z",
+        "response_ms": 1151,
+        "checked_at": "2026-12-04T01:32:51.706Z",
         "attempts": 1,
         "error": null
       }
@@ -3989,8 +3989,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://hdzu.org/",
-        "response_ms": 872,
-        "checked_at": "2026-12-03T01:26:42.190Z",
+        "response_ms": 911,
+        "checked_at": "2026-12-04T01:32:51.998Z",
         "attempts": 1,
         "error": null
       }
@@ -4045,8 +4045,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://pansou.de/",
-        "response_ms": 816,
-        "checked_at": "2026-12-03T01:26:42.655Z",
+        "response_ms": 956,
+        "checked_at": "2026-12-04T01:32:52.582Z",
         "attempts": 1,
         "error": null
       }
@@ -4102,8 +4102,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://kkso.net/",
-        "response_ms": 753,
-        "checked_at": "2026-12-03T01:26:42.728Z",
+        "response_ms": 835,
+        "checked_at": "2026-12-04T01:32:52.670Z",
         "attempts": 1,
         "error": null
       }
@@ -4158,8 +4158,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.zhuiju.us/",
-        "response_ms": 760,
-        "checked_at": "2026-12-03T01:26:42.786Z",
+        "response_ms": 815,
+        "checked_at": "2026-12-04T01:32:52.857Z",
         "attempts": 1,
         "error": null
       }
@@ -4214,8 +4214,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://gugeso.com/",
-        "response_ms": 2757,
-        "checked_at": "2026-12-03T01:26:43.062Z",
+        "response_ms": 3596,
+        "checked_at": "2026-12-04T01:32:52.909Z",
         "attempts": 1,
         "error": null
       }
@@ -4909,8 +4909,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://tv.xn--yhqu5zs87a.top/",
-        "response_ms": 282,
-        "checked_at": "2026-12-03T01:26:43.471Z",
+        "response_ms": 464,
+        "checked_at": "2026-12-04T01:32:53.505Z",
         "attempts": 1,
         "error": null
       }
@@ -4966,8 +4966,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/19",
-        "response_ms": 224,
-        "checked_at": "2026-12-03T01:26:43.481Z",
+        "response_ms": 631,
+        "checked_at": "2026-12-04T01:32:53.538Z",
         "attempts": 1,
         "error": null
       }
@@ -5024,8 +5024,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/18",
-        "response_ms": 322,
-        "checked_at": "2026-12-03T01:26:43.546Z",
+        "response_ms": 230,
+        "checked_at": "2026-12-04T01:32:53.672Z",
         "attempts": 1,
         "error": null
       }
@@ -5081,8 +5081,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/17",
-        "response_ms": 266,
-        "checked_at": "2026-12-03T01:26:43.705Z",
+        "response_ms": 614,
+        "checked_at": "2026-12-04T01:32:53.902Z",
         "attempts": 1,
         "error": null
       }
@@ -5140,8 +5140,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/16",
-        "response_ms": 241,
-        "checked_at": "2026-12-03T01:26:43.753Z",
+        "response_ms": 215,
+        "checked_at": "2026-12-04T01:32:53.969Z",
         "attempts": 1,
         "error": null
       }
@@ -5196,8 +5196,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/34",
-        "response_ms": 202,
-        "checked_at": "2026-12-03T01:26:43.868Z",
+        "response_ms": 633,
+        "checked_at": "2026-12-04T01:32:54.169Z",
         "attempts": 1,
         "error": null
       }
@@ -5252,8 +5252,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://b.zhuiju.me/p/15",
-        "response_ms": 188,
-        "checked_at": "2026-12-03T01:26:43.971Z",
+        "response_ms": 534,
+        "checked_at": "2026-12-04T01:32:54.184Z",
         "attempts": 1,
         "error": null
       }
@@ -5305,8 +5305,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://sidhub.cc/",
-        "response_ms": 140,
-        "checked_at": "2026-12-03T01:26:43.994Z",
+        "response_ms": 83,
+        "checked_at": "2026-12-04T01:32:54.516Z",
         "attempts": 1,
         "error": null
       }
@@ -5358,8 +5358,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://acg.rip/",
-        "response_ms": 826,
-        "checked_at": "2026-12-03T01:26:44.070Z",
+        "response_ms": 734,
+        "checked_at": "2026-12-04T01:32:54.599Z",
         "attempts": 1,
         "error": null
       }
@@ -5519,8 +5519,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.4kvm.cc/",
-        "response_ms": 812,
-        "checked_at": "2026-12-03T01:26:44.134Z",
+        "response_ms": 800,
+        "checked_at": "2026-12-04T01:32:54.718Z",
         "attempts": 1,
         "error": null
       }
@@ -5576,8 +5576,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://fdzys.com/",
-        "response_ms": 981,
-        "checked_at": "2026-12-03T01:26:44.159Z",
+        "response_ms": 1109,
+        "checked_at": "2026-12-04T01:32:54.802Z",
         "attempts": 1,
         "error": null
       }
@@ -5633,8 +5633,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.lsjys11.com/",
-        "response_ms": 651,
-        "checked_at": "2026-12-03T01:26:44.896Z",
+        "response_ms": 433,
+        "checked_at": "2026-12-04T01:32:55.333Z",
         "attempts": 1,
         "error": null
       }
@@ -5734,8 +5734,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://zndy.top/",
-        "response_ms": 972,
-        "checked_at": "2026-12-03T01:26:44.946Z",
+        "response_ms": 743,
+        "checked_at": "2026-12-04T01:32:55.518Z",
         "attempts": 1,
         "error": null
       }
@@ -5836,8 +5836,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.juzong01.me/",
-        "response_ms": 476,
-        "checked_at": "2026-12-03T01:26:45.140Z",
+        "response_ms": 386,
+        "checked_at": "2026-12-04T01:32:55.766Z",
         "attempts": 1,
         "error": null
       }
@@ -5892,8 +5892,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://jisuzhuiju.com/",
-        "response_ms": 2492,
-        "checked_at": "2026-12-03T01:26:45.547Z",
+        "response_ms": 2230,
+        "checked_at": "2026-12-04T01:32:55.911Z",
         "attempts": 1,
         "error": null
       }
@@ -5948,8 +5948,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://4k01.pianku.online/",
-        "response_ms": 140,
-        "checked_at": "2026-12-03T01:26:45.616Z",
+        "response_ms": 61,
+        "checked_at": "2026-12-04T01:32:56.152Z",
         "attempts": 1,
         "error": null
       }
@@ -6003,8 +6003,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://www.77dpw.vip/",
-        "response_ms": 420,
-        "checked_at": "2026-12-03T01:26:45.756Z",
+        "response_ms": 471,
+        "checked_at": "2026-12-04T01:32:56.213Z",
         "attempts": 1,
         "error": null
       }
@@ -6059,8 +6059,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.didahd.xyz/",
-        "response_ms": 1040,
-        "checked_at": "2026-12-03T01:26:45.819Z",
+        "response_ms": 522,
+        "checked_at": "2026-12-04T01:32:56.261Z",
         "attempts": 1,
         "error": null
       }
@@ -6116,8 +6116,8 @@
         "status": "unreachable",
         "http_status": null,
         "final_url": null,
-        "response_ms": 1543,
-        "checked_at": "2026-12-03T01:26:45.918Z",
+        "response_ms": 1343,
+        "checked_at": "2026-12-04T01:32:56.505Z",
         "attempts": 2,
         "error": "fetch failed"
       }
@@ -6171,8 +6171,8 @@
         "status": "unreachable",
         "http_status": null,
         "final_url": null,
-        "response_ms": 1213,
-        "checked_at": "2026-12-03T01:26:46.176Z",
+        "response_ms": 961,
+        "checked_at": "2026-12-04T01:32:56.684Z",
         "attempts": 2,
         "error": "fetch failed"
       }
@@ -6226,10 +6226,10 @@
         "status": "unreachable",
         "http_status": null,
         "final_url": null,
-        "response_ms": 1492,
-        "checked_at": "2026-12-03T01:26:46.859Z",
+        "response_ms": 15712,
+        "checked_at": "2026-12-04T01:32:56.783Z",
         "attempts": 2,
-        "error": "fetch failed"
+        "error": "The operation was aborted due to timeout"
       }
     },
     {
@@ -6281,8 +6281,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://dhvideo.cc/",
-        "response_ms": 264,
-        "checked_at": "2026-12-03T01:26:47.389Z",
+        "response_ms": 3279,
+        "checked_at": "2026-12-04T01:32:57.645Z",
         "attempts": 1,
         "error": null
       }
@@ -6391,8 +6391,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://zip0.com/?r=KBDIG8",
-        "response_ms": 233,
-        "checked_at": "2026-12-03T01:26:47.461Z",
+        "response_ms": 428,
+        "checked_at": "2026-12-04T01:32:57.848Z",
         "attempts": 1,
         "error": null
       }
@@ -6444,8 +6444,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://www.aipan.me/",
-        "response_ms": 266,
-        "checked_at": "2026-12-03T01:26:47.653Z",
+        "response_ms": 154,
+        "checked_at": "2026-12-04T01:32:58.141Z",
         "attempts": 1,
         "error": null
       }
@@ -6497,8 +6497,8 @@
         "status": "unreachable",
         "http_status": 850,
         "final_url": "https://www.kkys14.com/",
-        "response_ms": 2132,
-        "checked_at": "2026-12-03T01:26:47.694Z",
+        "response_ms": 2197,
+        "checked_at": "2026-12-04T01:32:58.276Z",
         "attempts": 2,
         "error": null
       }
@@ -6550,8 +6550,8 @@
         "status": "restricted",
         "http_status": 403,
         "final_url": "https://skr.skr1.cc:666/",
-        "response_ms": 1028,
-        "checked_at": "2026-12-03T01:26:47.919Z",
+        "response_ms": 2146,
+        "checked_at": "2026-12-04T01:32:58.295Z",
         "attempts": 1,
         "error": null
       }
@@ -6604,8 +6604,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://tv.lxyy.club/",
-        "response_ms": 415,
-        "checked_at": "2026-12-03T01:26:48.039Z",
+        "response_ms": 278,
+        "checked_at": "2026-12-04T01:33:00.441Z",
         "attempts": 1,
         "error": null
       }
@@ -6703,8 +6703,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://www.kanmovie.com.cn/",
-        "response_ms": 1714,
-        "checked_at": "2026-12-03T01:26:48.351Z",
+        "response_ms": 1871,
+        "checked_at": "2026-12-04T01:33:00.473Z",
         "attempts": 1,
         "error": null
       }
@@ -6757,8 +6757,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://cxys1.top/",
-        "response_ms": 1158,
-        "checked_at": "2026-12-03T01:26:48.454Z",
+        "response_ms": 882,
+        "checked_at": "2026-12-04T01:33:00.719Z",
         "attempts": 1,
         "error": null
       }
@@ -6912,8 +6912,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://yingxivod.com/",
-        "response_ms": 3077,
-        "checked_at": "2026-12-03T01:26:48.947Z",
+        "response_ms": 271,
+        "checked_at": "2026-12-04T01:33:00.924Z",
         "attempts": 1,
         "error": null
       }
@@ -6965,8 +6965,8 @@
         "status": "reachable",
         "http_status": 206,
         "final_url": "https://github.com/yuxino/mimi",
-        "response_ms": 525,
-        "checked_at": "2026-12-03T01:26:49.612Z",
+        "response_ms": 391,
+        "checked_at": "2026-12-04T01:33:01.195Z",
         "attempts": 1,
         "error": null
       }
@@ -7018,8 +7018,8 @@
         "status": "reachable",
         "http_status": 200,
         "final_url": "https://101movies.pages.dev/",
-        "response_ms": 180,
-        "checked_at": "2026-12-03T01:26:49.826Z",
+        "response_ms": 72,
+        "checked_at": "2026-12-04T01:33:01.586Z",
         "attempts": 1,
         "error": null
       }
